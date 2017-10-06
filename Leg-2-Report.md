@@ -1,2 +1,2 @@
 So far, the only package we think we're going to need is Realm. Our basic plan is to use Realm for inter-session budget storage as well as our runtime data structuring. This avoids the need for playing with Java data structures too much, and lets us focus more on functionality. The wireframes below show the most important views (in our opinion) of the app.
-[[images/MainActivity.png images/RecordActivity.png]]
+{[[images/MainActivity.png]] [[images/RecordActivity.png]]}
