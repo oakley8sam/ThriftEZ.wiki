@@ -1,0 +1,5 @@
+Harper here! This leg was focused on creating a minimum viable product for our app. In our case, that entailed making it possible to add, delete, and edit expenditure categories, charge an expense to a category, and view the budget so that the user can see how much they have left and how much they've spent, out of their totals in each category.  
+
+My contribution to this leg was primarily in the area of activity design and output formatting. I designed all of the activities for the budget editing and "wired up" the intents to ensure the ability to switch between activities. I also figured out how to (admittedly crudely) format the budget printing so that it should be able to scroll down through fairly long budgets, and also handle over-length strings. It's not particularly pretty right now, but later we can go back through and implement it using a TableView.
+
+Next steps (after security tests) will entail refactoring the UI to make it more pleasing and remove some of the menu pages we currently have. Another thing coming down the pipeline is making the budget refresh at the top of every month, so that you don't have to manually rebuild it every month.
