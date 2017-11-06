@@ -10,5 +10,7 @@ The small user base that we tested on gave us a few ideas, some of which we chan
 
 Through this initial testing phase (after the surprising long amount of time it took to get lint working on my system, which turned out to be way more challenging than it probably should have) we learned of tools such as lint and the android studio testing capabilities (as well as espresso, though we didn't end up using it) and how they can be used to keep things running smoothly and prevent both small and large issues in the code and program itself. 
 
+Another small step we took was getting the budget to reset when the app is opened for the first time on a new month. This allows us to store old months (which will be viewable as a "spending history" when we get the calendar working) to use for data and allow the user to look back on their past spending. This was a rather simple fix regarding the budget object (just added a variable for 'monthCreated'), but detecting the current date was a bit confusing due to Java's Calendar object being a little bit unwieldy. Once we got that figured out, however, it was a simple matter of changing the logic regarding realm in order to allow a new budget to be created at the right time. 
+
 TALK ABOUT PLAYING AROUND WITH CALENDAR FUNCTIONALITY, AND WHAT WE PLAN TO DO WITH IT
 
