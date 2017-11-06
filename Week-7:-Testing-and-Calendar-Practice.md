@@ -6,7 +6,7 @@ We used instrumentation tests to tests the functionality of our three main objec
 
 Overall, neither Lint nor instrumentation testing found many heinous problems, though that may be due to the simplicity of our app. We currently do not have many dependencies (only Realm for data management and Fabric for Crash reports), and most of ThriftEZ' functionality is simply data storage and reading. When we add the calendar functionality in the near future, however, we will probably have more dependencies to worry about. We had also tried UI testing with Espresso, but decided that our UI was a little too simple to need extensive testing through an outside program. 
  
-TALK ABOUT USER TESTING
+The small user base that we tested on gave us a few ideas, some of which we changed immediately, and some of which we have plans to change or implement in the near future. For instance, we made a couple of minor UI changes that the majority of the users suggested which we believe make the user experience easier and the app more clear to interact with. The users also suggested a calendar function, which we already planned on implementing next. 
 
 TALK ABOUT PLAYING AROUND WITH CALENDAR FUNCTIONALITY, AND WHAT WE PLAN TO DO WITH IT
 
