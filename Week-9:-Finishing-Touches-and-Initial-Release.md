@@ -10,7 +10,11 @@ The entire process of populating a table is incredibly repetitive (we needed to 
 
 After UI beautification, we finished up our first release by cleaning the code, and preparing for initial release. The release process is not exactly painless, there are a lot of hoops to jump through, and there were surprises like the required "featured graphic" item (which in the interest of releasing on time, we decided to go with a very basic image using an online graphic creator). Regardless, there were many useful resources provided by Android itself, so after a good amount of reading, it turned into an easy step by step process. In all honesty, the hardest part of this process was writing the app's description, cause I am pretty bad at writing catchy and interesting blurbs in such a concise way. 
 
-//PUT OTHER STUFF ABOVE THE LINK
+Harper here! My primary role this week, as it has been several times now, was design and "prettifying". Our old dummy UI had a lot of cluttered text, so I stripped all of that out and replaced it with a unified button scheme. We tried to model our basic UI structure off of apps like Snapchat or the iOS camera app, where there are several small "option" icons along the bottom of the screen, with a large, round "main functionality" button centered above those. In the case of Snapchat, that's the shutter button. For us, that's the "record expense" button.
+
+I also made us a logo in two versions, a 70x70 version for the launcher icon, and a 512x512 icon for the Play store. The smaller one was much easier to make, because it was pretty much just pixel art. I ended up learning a lot about channels in GIMP to produce the 512x512 version!
+
+Some of the icons I added were "home-grown", specifically the "record expense" and "add category" buttons, as well as the two versions of the app icon. Others, the "list expenses", "remove category", and "edit category" buttons used open-source assets from thenounproject.com for things like a garbage can, a pencil, or an itemized list icon. I could have made these myself, but The Noun Project is free and they look better than what I would have come up with.
 
 We are proud to be able to put our initial release out, and hope people will check it out. Here's the google play store link: https://play.google.com/store/apps/details?id=com.oakley8sam.thriftez
  
