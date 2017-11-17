@@ -9,3 +9,8 @@ budgetInfoTable.addView(tr, new TableLayout.LayoutParams
 The entire process of populating a table is incredibly repetitive (we needed to add four different views with different information and attributes to each row), but overall was quite simple after learning about contexts, view formatting, and view creation in java. 
 
 After UI beautification, we finished up our first release by cleaning the code, and preparing for initial release. The release process is not exactly painless, there are a lot of hoops to jump through, and there were surprises like the required "featured graphic" item (which in the interest of releasing on time, we decided to go with a very basic image using an online graphic creator). Regardless, there were many useful resources provided by Android itself, so after a good amount of reading, it turned into an easy step by step process. In all honesty, the hardest part of this process was writing the app's description, cause I am pretty bad at writing catchy and interesting blurbs in such a concise way. 
+
+//PUT OTHER STUFF ABOVE THE LINK
+
+We are proud to be able to put our initial release out, and hope people will check it out. Here's the google play store link: https://play.google.com/store/apps/details?id=com.oakley8sam.thriftez
+ 
