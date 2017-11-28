@@ -3,3 +3,5 @@ Sam: This week was pretty light on work. Most of this week was spent talking to 
 Its good that Github has such a good issue tracker, then, because we got an influx of bugs and enhancement ideas right off the bat. This feature makes it much easier to remember and track the progress towards fixing/adding these changes. So while we have a lot of things to change in the coming week, this feature will make it easy to make sure we're not forgetting anything.
 
 In the next week, in the lead-up to the app's first update, we are obviously planning on implementing the necessary changes, as well as adding any new features or changes we think of/hear of in the meantime. 
+
+Harper here! I've mostly been working on getting testers involved, because I have quite a few friends with Android devices. I've also been trying to keep our issue tracker up to date, and working out what the best solutions are to the bugs we've found with Sam.
